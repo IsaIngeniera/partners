@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos - Partners Campus EAFIT</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="brand-container">
+            <img src="img/logo1.jpg" alt="Logo P" class="nav-logo-img">
+            <span class="brand-text">PARTNERS CAMPUS</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="JuntaDirectiva.html">Junta Directiva</a></li>
+            <li><a href="Eventos.html" class="active" style="color: var(--primary-blue); font-weight:bold;">Eventos</a></li>
+            <li><a href="PlanPadrino.html">Plan Padrino</a></li>
+            <li><a href="Chatbot.html" class="cta-button">Chatbot</a></li>
+        </ul>
+    </nav>
+
+    <header class="events-hero">
+        <h1 class="section-title">Eventos de Nuestro Grupo</h1>
+        <p style="text-align: center; color: #666;">Impactando vidas a través de la acción.</p>
+    </header>
+
+    <section class="events-container">
+        <div class="events-grid">
+
+            <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="Voluntarios Por Un Día (VPUD)" 
+                 data-location="Universidad EAFIT"
+                 data-image="img/vpud2.jpg"
+                 data-desc="VPUD es el puente que construimos entre la comunidad eafitense y la realidad social de nuestra ciudad. Transformamos la universidad en una vitrina de solidaridad donde múltiples fundaciones tienen la oportunidad de exponer su misión y captar nuevos voluntarios. No es solo una feria; es una plataforma de visibilización que sensibiliza a los estudiantes y conecta corazones dispuestos a servir con causas que necesitan manos y voces.">
+                
+                <div class="card-img-top">
+                    <img src="img/vpud.jpg" alt="Evento 1"> </div>
+                <div class="card-body">
+                    <h3>Voluntarios por un día (VPUD)</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Feria de fundaciones</span>
+                        <span><i class="fas fa-map-marker-alt"></i>Universidad EAFIT</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+
+            <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="" 
+                 data-location="La Noche Internacional (LANI)"
+                 data-image="img/lani2.jpg"
+                 data-desc="LANI es la máxima expresión de la multiculturalidad en el campus. Es un viaje alrededor del mundo sin salir de EAFIT.
+
+Gastronomía (Festival de Sabores): Los estudiantes de intercambio se convierten en embajadores de su tierra, ofreciendo degustaciones gratuitas que nos permiten probar el mundo a bocados.
+
+Show Cultural: Dentro del auditorio, la magia sucede. Los estudiantes internacionales y miembros del grupo preparan performances artísticos, bailes y representaciones teatrales que rompen estereotipos y celebran la diversidad global. Es el momento donde las banderas desaparecen y solo queda el talento humano.">
+                
+                <div class="card-img-top">
+                    <img src="img/lani.jpg" alt="Evento 2">
+                </div>
+                <div class="card-body">
+                    <h3>La Noche Internacional (LANI)</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Estudiantes locales y estudiantes de intercambio</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Auditorio Fundadores EAFIT</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+
+            <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="The Kids Proyect (TKP)" 
+                 data-location="Fundaciones"
+                 data-image="img/tkp2.jpg"
+                 data-desc="TKP es nuestra apuesta por el futuro. A lo largo del año, adoptamos un compromiso real con fundaciones de niños, utilizando la enseñanza del inglés como herramienta de empoderamiento social. A través de la lúdica, juegos interactivos y mucho amor, no solo enseñamos un segundo idioma, sino que brindamos esperanza, referentes positivos y un espacio seguro donde los niños pueden soñar en grande.">
+                
+                <div class="card-img-top">
+                    <img src="img/tkp.jpg" alt="Evento 3">
+                </div>
+                <div class="card-body">
+                    <h3>The Kids Proyect (TKP)</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Fundaciones de Niños</span>
+                        <span><i class="fas fa-map-marker-alt"></i>Fundaciones</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+
+            <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="CUPA" 
+                 data-location="Parques Comfama"
+                 data-image="img/TKP"
+                 data-desc="CUPA es una inmersión total en un Parque Comfama, donde estudiantes locales e internacionales comparten un día entero de retos y naturaleza. El objetivo es mostrar la riqueza turística de nuestra región mientras se fortalecen los lazos de amistad en un ambiente de convivencia real y diversión.">
+                
+                <div class="card-img-top">
+                    <img src="img/evento4.jpg" alt="Evento 4">
+                </div>
+                <div class="card-body">
+                    <h3>CUPA</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Estudiantes locales y estudiantes de intercambio</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Parques Comfama</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+
+            <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="Proyecto Especial" 
+                 data-location="Fundaciones"
+                 data-image="img/proyectoespecial2.jpg"
+                 data-desc="Iniciativa social orientada a apoyar una fundación vulnerable distinta a las infantiles. En este proyecto, el grupo se compromete de corazón con las necesidades específicas de la fundación, participando activamente en las actividades que esta requiera. Un ejemplo de ello fue la colaboración en la construcción de una granja el año pasado.">
+                
+                <div class="card-img-top">
+                    <img src="img/proyectoespecial.jpg" alt="Evento 5">
+                </div>
+                <div class="card-body">
+                    <h3>Proyecto Especial</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Fundaciones vulnerables</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Fundaciones</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+
+            <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="Friends Without Borders" 
+                 data-location="EAFIT"
+                 data-image="img/friends.jpg"
+                 data-desc="Un espacio relajado y seguro diseñado para romper el hielo. Los juegos de mesa y los snacks son una excusa perfecta para derribar las barreras del idioma. Es el entorno ideal para que estudiantes locales y extranjeros interactuen en un ambiente de sano esparcimiento, fomentando amistades genuinas.">
+                
+                <div class="card-img-top">
+                    <img src="img/friends2.jpg" alt="Evento 6">
+                </div>
+                <div class="card-body">
+                    <h3>Friends Without Borders</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Estudiantes locales y estudiantes de intercambio</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Universidad EAFIT</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+
+            <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="Integración Partners" 
+                 data-location="Parques Comfama"
+                 data-image="img/integracion2.jpg"
+                 data-desc="Actividad diseñada para fortalecer los lazos entre los miembros del grupo, promoviendo un ambiente de confianza, comodidad y conexión. Generalmente se realiza en espacios como parques Comfama y busca fomentar la convivencia, el trabajo en equipo y una mejor interacción en los demás eventos del grupo.">
+                
+                <div class="card-img-top">
+                    <img src="img/integracion.jpg" alt="Evento 7">
+                </div>
+                <div class="card-body">
+                    <h3>Integración Partners</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Miembros del grupo</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Parques Comfama</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+
+             <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="Plan Padrinos, Gallos y Pollos" 
+                 data-location="EAFIT"
+                 data-image="img/planpadrino2.jpg"
+                 data-desc="Programa de acompañamiento que busca integrar a los nuevos miembros al grupo mediante la asignación de padrinos. Su objetivo es garantizar una bienvenida cercana, fortalecer la unión del grupo y crear un ambiente de apoyo y acogida desde el inicio.">
+                
+                <div class="card-img-top">
+                    <img src="img/planpadrino1.jpg" alt="Evento 8">
+                </div>
+                <div class="card-body">
+                    <h3>Plan Padrinos, Gallos y Pollos</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Miembros antiguos y miembros nuevos</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Universidad EAFIT</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+
+             <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="Asambleas" 
+                 data-location="EAFIT"
+                 data-image="img/asamblea2.jpg"
+                 data-desc="Espacios fundamentales de encuentro en los que participan todos los miembros del grupo. En ellos se comparten decisiones importantes, información relevante y se fortalece la comunicación y el sentido de pertenencia.">
+                
+                <div class="card-img-top">
+                    <img src="img/asamblea.jpg" alt="Evento 9">
+                </div>
+                <div class="card-body">
+                    <h3>Asambleas</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Miembros del grupo</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Universidad EAFIT</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+
+             <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="Assessment" 
+                 data-location="Plazoleta del estudiante - EAFIT"
+                 data-image="img/assessment2.jpg"
+                 data-desc="Jornada de evaluación compuesta por diversas dinámicas grupales, cuyo propósito es seleccionar a los nuevos integrantes del grupo. A través de estas actividades se observan habilidades como liderazgo, trabajo en equipo, creatividad y resolución de problemas.">
+                
+                <div class="card-img-top">
+                    <img src="img/assessment.jpg" alt="Evento 10">
+                </div>
+                <div class="card-body">
+                    <h3>Assessment</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Aspirantes y miembros del grupo</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Plazoleta del estudiante - EAFIT</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+
+             <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="Proyecto de Pollos" 
+                 data-location="EAFIT"
+                 data-image="img/pollo3.jpg"
+                 data-desc="Proyecto liderado por los nuevos miembros, en el cual demuestran sus capacidades de liderazgo, innovación y trabajo en equipo mediante el desarrollo de una actividad propuesta y ejecutada por ellos mismos.">
+                
+                <div class="card-img-top">
+                    <img src="img/pollo2.jpg" alt="Evento 11">
+                </div>
+                <div class="card-body">
+                    <h3>Proyecto de Pollos</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Miembros del grupo e integrantes nuevos</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Universidad EAFIT</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+            
+             <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="Premios" 
+                 data-location="EAFIT"
+                 data-image="img/premios3.jpg"
+                 data-desc="Evento de cierre de año en el que se reconocen y celebran los aportes, logros y compromiso de los miembros del grupo. Es un espacio para compartir, agradecer y fortalecer los lazos dentro de la comunidad Partners.">
+                
+                <div class="card-img-top">
+                    <img src="img/premios.jpg" alt="Evento 12">
+                </div>
+                <div class="card-body">
+                    <h3>Premios</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Miembros del grupo</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Universidad EAFIT</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+
+            <div class="event-card" 
+                 onclick="openModal(this)"
+                 data-title="PGT" 
+                 data-location="EAFIT"
+                 data-image="img/pgt3.jpg"
+                 data-desc="Es la noche donde celebramos que un Partner no es solo un líder, sino un artista. A través del baile, el canto, la comedia y el teatro, los miembros del grupo revelan sus talentos ocultos. Es un espacio vital para la catarsis, la risa colectiva y para reforzar la unión del grupo, recordándonos que la diversión es un pilar fundamental de nuestra cultura organizacional.">
+                
+                <div class="card-img-top">
+                    <img src="img/pgt2.jpg" alt="Evento 12">
+                </div>
+                <div class="card-body">
+                    <h3>Partners Got Talent (PGT)</h3>
+                    <div class="card-meta">
+                        <span><i class="fas fa-users"></i> Miembros del grupo</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Universidad EAFIT</span>
+                    </div>
+                    <button class="btn-ver-mas">Ver detalles</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div id="eventModal" class="modal-overlay" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <img id="modalImg" src="" alt="Evento" class="modal-image">
+            <div class="modal-text">
+                <h2 id="modalTitle">Título del Evento</h2>
+                <p id="modalLocation" class="modal-location-tag"><i class="fas fa-map-marker-alt"></i> Ubicación</p>
+                <p id="modalDesc">Descripción detallada...</p>
+            </div>
+        </div>
+    </div>
+ <footer>
+        <p>&copy; 2026 Partners Campus EAFIT</p>
+        <p style="font-size: 0.8rem; margin-top: 5px; opacity: 0.7;">Diseñado por Isabella Ocampo Sánchez | Vicepresidenta 2026</p>
+        
+        <div class="footer-links" style="margin-top: 1rem;">
+            <a href="https://www.instagram.com/partnerscampuseafit" target="_blank">
+                <i class="fab fa-instagram"></i> Instagram
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

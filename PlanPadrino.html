@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Padrino - Partners Campus EAFIT</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="lockScreen">
+  <div class="lock-box">
+    <h2>🔒 Acceso Restringido</h2>
+    <p>Ingresa la palabra clave de Partners para continuar.</p>
+    <input type="password" id="passwordInput" placeholder="Palabra clave...">
+    <button onclick="checkPassword()">Ingresar</button>
+    <p id="errorMsg" style="color: red; display: none; margin-top: 10px;">Clave incorrecta</p>
+  </div>
+</div>
+
+
+    <nav>
+        <div class="brand-container">
+            <img src="img/logo1.jpg" alt="Logo P" class="nav-logo-img">
+            <span class="brand-text">PARTNERS CAMPUS</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="JuntaDirectiva.html">Junta</a></li>
+            <li><a href="Eventos.html">Eventos</a></li>
+            <li><a href="PlanPadrino.html" class="active" style="color: var(--primary-blue); font-weight:bold;">Plan Padrino</a></li>
+            <li><a href="Chatbot.html" class="cta-button">Chatbot</a></li>
+        </ul>
+    </nav>
+
+    <header class="padrino-hero">
+        <h1 class="section-title">Padrinos, Gallos y Pollos</h1>
+        <p class="hero-subtitle">¡Descubre tu rol en esta gran familia!</p>
+    </header>
+
+    <section class="dashboard-fun-zone">
+        
+        <div class="deco-star star-1"><i class="fas fa-star"></i></div>
+        <div class="deco-star star-2"><i class="fas fa-star"></i></div>
+        <div class="deco-star star-3"><i class="fas fa-star"></i></div>
+        <div class="deco-star star-4"><i class="fas fa-star"></i></div>
+        <div class="deco-star star-5"><i class="fas fa-star"></i></div>
+        <div class="deco-star star-6"><i class="fas fa-star"></i></div>
+
+        <div class="menu-grid">
+            
+            <div class="fun-card card-roles" onclick="openRolesModal()">
+                <div class="fun-icon">
+                    <i class="fas fa-random"></i>
+                </div>
+                <div class="text-content">
+                    <h3>Roles del Grupo</h3>
+                    <p>Entiende la diferencia entre Gallo, Padrino y Pollo aquí.</p>
+                </div>
+                <span class="fun-btn">Ver explicación &rarr;</span>
+            </div>
+
+            <a href="Pollos.html" class="fun-card card-pollos">
+                <div class="fun-icon emoji-icon">🐣</div>
+                <h3>Pollos</h3>
+                <p>Nuevos talentos.</p>
+                <span class="fun-btn">Ir a Pollos</span>
+            </a>
+
+            <a href="Padrinos.html" class="fun-card card-padrinos">
+                <div class="fun-icon emoji-icon">🤝</div>
+                <h3>Padrinos</h3>
+                <p>Guías del camino.</p>
+                <span class="fun-btn">Ir a Padrinos</span>
+            </a>
+
+            <a href="Gallos.html" class="fun-card card-gallos">
+                <div class="fun-icon emoji-icon">🐓</div>
+                <h3>Gallos</h3>
+                <p>Líderes expertos.</p>
+                <span class="fun-btn">Ir a Gallos</span>
+            </a>
+
+        </div>
+
+    </section>
+
+   <div id="rolesModal" class="modal-overlay" onclick="closeRolesModal()">
+  <div class="modal-content roles-content" onclick="event.stopPropagation()">
+    <span class="close-btn" onclick="closeRolesModal()">&times;</span>
+
+    <h2 class="roles-title">Roles del Grupo</h2>
+    <p class="roles-subtitle">Entiende la dinámica y tu responsabilidad</p>
+
+    <div class="roles-explanation-grid">
+      <div class="role-item card-padrino">
+        <div class="icon-container">🤝</div>
+        <h3>PADRINO</h3>
+        <p>Es el <strong>pilar fundamental</strong> en la acogida del nuevo miembro. Es el encargado de orientar, acompañar y garantizar su integración exitosa. Debe contar con tiempo para el "Pollo", liderar con el ejemplo en los retos y contagiar la esencia de Partners.</p>
+      </div>
+
+      <div class="role-item card-pollo">
+        <div class="icon-container">🐣</div>
+        <h3>POLLO</h3>
+        <p>Es quien recién inicia su camino. Su rol es la <strong>participación activa</strong>, manteniendo una mentalidad abierta para aprender, adaptarse y crecer hombro a hombro junto a los demás miembros.</p>
+      </div>
+
+      <div class="role-item card-gallo">
+        <div class="icon-container">🐓</div>
+        <h3>GALLO</h3>
+        <p>Es quien busca reintegrarse. Su acompañamiento es flexible; participa en retos y cuida al "Pollo", pero <strong>nada es obligatorio</strong>. Sus acciones nacen de la voluntad genuina de reconectar con el grupo.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <footer>
+        <p>&copy; 2026 Partners Campus EAFIT</p>
+        <p style="font-size: 0.8rem; margin-top: 5px; opacity: 0.7;">Diseñado por Isabella Ocampo Sánchez | Vicepresidenta 2026</p>
+        
+        <div class="footer-links" style="margin-top: 1rem;">
+            <a href="https://www.instagram.com/partnerscampuseafit" target="_blank">
+                <i class="fab fa-instagram"></i> Instagram
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
