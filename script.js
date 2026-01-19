@@ -100,9 +100,7 @@ document.addEventListener('keydown', function(event) {
 });
 
 
-
-
-const cod = "1c0631f4672d9692463032439c2f6d0a793d56b0d912530c85c25608b46d54d9";
+const cod = "756e696f6e"; 
 
 document.addEventListener("DOMContentLoaded", () => {
     const isAuthorized = sessionStorage.getItem("partnersAccess");
@@ -113,14 +111,15 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 });
 
-async function sha256(message) {
-    const msgBuffer = new TextEncoder().encode(message);
-    const hashBuffer = await crypto.subtle.digest('SHA-256', msgBuffer);
-    const hashArray = Array.from(new Uint8Array(hashBuffer));
-    return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+function textToHex(str) {
+    let hex = '';
+    for(let i=0;i<str.length;i++) {
+        hex += ''+str.charCodeAt(i).toString(16);
+    }
+    return hex;
 }
 
-async function checkPassword() {
+function checkPassword() {
     const input = document.getElementById("passwordInput");
     const errorMsg = document.getElementById("errorMsg");
     const lockScreen = document.getElementById("lockScreen");
@@ -129,23 +128,17 @@ async function checkPassword() {
 
     const inputClean = input.value.toLowerCase().trim();
 
-    try {
-        const inputHash = await sha256(inputClean);
+    const inputHex = textToHex(inputClean);
+    console.log("La palabra '" + inputClean + "' en Hexadecimal es: " + inputHex);
 
-        if (inputHash === cod) {
-            lockScreen.style.display = "none";
-            sessionStorage.setItem("partnersAccess", "true");
-        } else {
-            errorMsg.style.display = "block";
-            input.value = ""; 
-        }
-    } catch (e) {
-        console.error(e);
-        alert("⚠️");
+    if (inputHex === cod) {
+        lockScreen.style.display = "none";
+        sessionStorage.setItem("partnersAccess", "true");
+    } else {
+        errorMsg.style.display = "block";
+        input.value = ""; 
     }
 }
-
-// Configurar tecla Enter
 const passInput = document.getElementById("passwordInput");
 if (passInput) {
     passInput.addEventListener("keypress", function(event) {
